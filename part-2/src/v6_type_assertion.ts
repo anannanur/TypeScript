@@ -1,3 +1,5 @@
+// as Syntax
+
 type Status = "pending" | "approved" | "rejected"
 
 const someStatus : string = "pending"
@@ -8,3 +10,22 @@ const showStatus = (status: Status) =>{
 }
 
 showStatus(someStatus as Status)
+
+
+// non-null assertion 
+interface Config {
+    port?: number
+}
+
+const config : Config ={
+    port : 5000,   
+}
+const currentPort : number = config.port!
+// const currentPort : number = config.port as number
+
+// constant assertion 
+
+const configuration = {
+    port : 8000,
+    prefix : "/api/v2"
+} as const
