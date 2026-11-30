@@ -2,7 +2,7 @@
 
 let x : any = "hlw"
 x= 123
-x.length()
+// x.length
 
 let somthing: unknown = '123'
 
@@ -48,5 +48,5 @@ const getError = (msg : string): never =>{
     throw new Error(msg)
 }
 
-const x1: null = getError("err")
+// const x1: null = getError("err")
 
